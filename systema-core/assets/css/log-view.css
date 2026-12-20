@@ -1,0 +1,15 @@
+				.systema-logging .systema-log-toolbar { margin: 12px 0; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+				.systema-logging .systema-log-verbose-state { font-weight: 600; margin-right: 6px; }
+				.systema-logging .systema-log-view {
+					background: #1e1e1e; color: #d4d4d4; border: 1px solid #0f0f0f; border-radius: 4px;
+					padding: 12px; max-height: 70vh; overflow: auto;
+					font-family: Consolas, Monaco, "Courier New", monospace; font-size: 12px; line-height: 1.5;
+				}
+				.systema-logging .sl-row { white-space: pre-wrap; word-break: break-word; padding: 1px 0; }
+				.systema-logging .sl-emergency,
+				.systema-logging .sl-alert,
+				.systema-logging .sl-critical { color: #ff5370; font-weight: 600; }
+				.systema-logging .sl-error   { color: #f48771; }
+				.systema-logging .sl-warning { color: #e2c08d; }
+				.systema-logging .sl-notice  { color: #9cdcfe; }
+				.systema-logging .sl-debug   { color: #808080; }

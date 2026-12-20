@@ -1,0 +1,126 @@
+# Copyright (C) 2025 SystemaObscura
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Systema Core 1.11.0\n"
+"Report-Msgid-Bugs-To: https://systemaobscura.com\n"
+"POT-Creation-Date: 2025-01-01T00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Generator: WP-CLI 2.8.1\n"
+"X-Domain: systema-core\n"
+
+#: systema-core/systema-core.php:325
+msgid "Unknown"
+msgstr ""
+
+#: systema-core/systema-core.php:414
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: systema-core/systema-core.php:437
+msgid "This plugin is registered with Systema but has no admin page template."
+msgstr ""
+
+#: systema-core/systema-core.php:438
+msgid "Create includes/admin-page.php in the plugin directory to add content."
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:189
+#: systema-core/class-systema-menu-manager.php:190
+msgid "Systema"
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:232
+msgid "Systema Plugins"
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:233
+msgid "Welcome to the Systema plugin suite. Select a plugin below to get started."
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:261
+msgid "Report a Bug"
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:269
+#: systema-core/class-systema-menu-manager.php:270
+msgid "Report a Bug"
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:270
+msgid "Please describe the issue you are experiencing. We will get back to you as soon as possible."
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:276
+msgid "Your Name"
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:281
+msgid "Contact Email"
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:286
+msgid "Website Domain"
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:291
+msgid "Describe the Problem"
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:297
+msgid "Submit Report"
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:312
+msgid "Welcome to Systema"
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:319
+msgid "Systema Core"
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:322
+msgid "Loaded by:"
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:621
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:666
+msgid "Security check failed. Please refresh the page and try again."
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:672
+msgid "You do not have permission to submit bug reports."
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:686
+msgid "Please enter your name."
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:692
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:698
+msgid "Please describe the problem you are experiencing."
+msgstr ""
+
+#. translators: %s: site URL
+#: systema-core/class-systema-menu-manager.php:720
+msgid "[Systema Bug Report] from %s"
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:751
+msgid "Thank you! Your bug report has been submitted successfully. We will review it and get back to you."
+msgstr ""
+
+#: systema-core/class-systema-menu-manager.php:755
+msgid "Failed to send the bug report. Please try again or contact support directly."
+msgstr ""

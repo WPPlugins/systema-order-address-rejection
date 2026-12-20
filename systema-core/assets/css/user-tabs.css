@@ -1,0 +1,6 @@
+.systema-user-tabs{border:1px solid #dcdcde;border-radius:4px;max-width:920px;margin:6px 0 24px;background:#fff}
+.systema-ut-nav{display:flex;flex-wrap:wrap;gap:2px;background:#f6f7f7;border-bottom:1px solid #dcdcde;padding:6px 6px 0}
+.systema-ut-tab{background:transparent;border:1px solid transparent;border-bottom:none;padding:8px 14px;cursor:pointer;font-size:13px;color:#2c3338;border-radius:4px 4px 0 0}
+.systema-ut-tab.active{background:#fff;border-color:#dcdcde;font-weight:600;margin-bottom:-1px}
+.systema-ut-panel{display:none;padding:16px}
+.systema-ut-panel.active{display:block}

@@ -1,0 +1,15 @@
+{
+  "_comment": "Canonical feature matrix for Systema Order Address Rejection. Single source of truth: the build manifest (product.xml -> systemaobscura.com product page) is generated from it via {{features_free}}. This is a single-tier FREE plugin with no feature gating — every feature is included for everyone. The 'pro' column mirrors 'free' and is unused (the manifest has only a Free tier).",
+  "features": [
+    { "key": "reject", "name": "Address-Based Order Rejection", "description": "Reject orders at checkout when the billing or shipping address matches your rejection list", "free": "✓", "pro": "✓" },
+    { "key": "unlimited", "name": "Unlimited Rejection Addresses", "description": "No cap on the number of addresses on the rejection list", "free": "✓", "pro": "✓" },
+    { "key": "billing_shipping", "name": "Billing & Shipping Match", "description": "Checks both the billing and shipping address on every order", "free": "✓", "pro": "✓" },
+    { "key": "normalize", "name": "Smart Address Matching", "description": "Normalises address lines and postcodes so minor formatting differences still match", "free": "✓", "pro": "✓" },
+    { "key": "add_from_order", "name": "Add From Any Order", "description": "One-click add of an order's address to the rejection list from the order screen", "free": "✓", "pro": "✓" },
+    { "key": "reasons", "name": "Configurable Rejection Reasons", "description": "Maintain your own list of rejection reasons for the order screen", "free": "✓", "pro": "✓" },
+    { "key": "message", "name": "Custom Customer Message", "description": "Show your own message on the cart page when an order is rejected", "free": "✓", "pro": "✓" },
+    { "key": "audit", "name": "Audit Log", "description": "Every rejection event is logged for later review", "free": "✓", "pro": "✓" },
+    { "key": "hpos", "name": "HPOS Compatible", "description": "Works with WooCommerce High-Performance Order Storage", "free": "✓", "pro": "✓" },
+    { "key": "updates", "name": "Automatic Updates", "description": "One-click plugin updates from systemaobscura.com", "free": "✓", "pro": "✓" }
+  ]
+}

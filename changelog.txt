@@ -1,0 +1,25 @@
+*** Systema Order Address Rejection Changelog ***
+
+2026-12-14 - version 01.00.008
+* Fix - systemaCore: replaced inline <style>/<script> output (menu dashboard, log viewer, user-profile tabs) with enqueued assets under systema-core/assets via wp_enqueue_style/script + wp_add inline/localize; new SYSTEMA_CORE_URL constant. (wp.org: use wp_enqueue)
+* Fix - systemaCore bug report: dropped the admin WordPress username from the sent payload and added an in-form disclosure of the system info included (site URL, WP/PHP versions, active Systema plugins). (wp.org: phoning home without disclosure)
+* Fix - systemaCore loader.php used the systema-wholesale-order-management text domain for one string; corrected to systema-core.
+* Build - build-wporg.sh now rewrites the bundled systema-core text domain to the plugin slug and normalises the Text Domain header (rewrite-wporg-textdomain.py). (wp.org: text domain must match slug) Pro/store builds keep systema-core.
+
+2026-12-11 - version 01.00.007
+* Tweak - Updated the WC tested up to header to 11.3 (was 10.8) so it declares support for the current WooCommerce major (QIT validation).
+
+2026-12-10 - version 01.00.006
+* Tweak - Corrected on-screen and readme copy describing how addresses are added. Addresses are added from the order screen card; the Rejection List tab is where existing entries are reviewed, searched, and removed.
+
+2026 - version 01.00.005
+* Tweak - Licence and update check-ins no longer block front-end requests: short timeout, single-flight guard, last known state kept on a failed check, and a background retry about every 30 minutes.
+
+2026 - version 01.00.003
+* Tweak - Modernised to current Systema plugin standards: shared systemaCore, HPOS and Cart and Checkout Blocks compatibility declared. Retired the unused licensing tier machinery; the plugin is free with no gating.
+
+2026 - version 01.00.002
+* Tweak - Released as a free plugin: address rejection runs for every install with no licence requirement and no address limit.
+
+2026 - version 01.00.001
+* Initial release.

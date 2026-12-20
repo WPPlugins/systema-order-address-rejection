@@ -1,0 +1,101 @@
+/* SOAR Admin Styles */
+
+.soar-wrap .nav-tab-wrapper {
+    margin-bottom: 0;
+}
+
+.soar-tab-content {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-top: none;
+    padding: 20px;
+}
+
+/* Settings tab */
+.soar-reason-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.soar-reason-row .soar-remove-reason {
+    color: #dc3232;
+    font-weight: bold;
+    min-width: 30px;
+}
+
+/* Status badges */
+.soar-status.active {
+    color: #46b450;
+    font-weight: 600;
+}
+
+.soar-status.inactive {
+    color: #dc3232;
+    font-weight: 600;
+}
+
+/* Rejection status in meta box */
+.soar-rejection-status {
+    background: #fef1f1;
+    border-left: 4px solid #dc3232;
+    padding: 8px 12px;
+    margin-bottom: 12px;
+}
+
+/* Meta box */
+.soar-meta-box-content select,
+.soar-meta-box-content input[type="text"] {
+    width: 100%;
+}
+
+.soar-meta-box-content label {
+    display: block;
+    cursor: pointer;
+}
+
+/* Tables */
+#soar-rejection-table th,
+#soar-audit-table th {
+    white-space: nowrap;
+}
+
+#soar-rejection-table td,
+#soar-audit-table td {
+    vertical-align: middle;
+}
+
+/* List controls */
+.soar-list-controls,
+.soar-log-controls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Pagination */
+.soar-page-btn {
+    cursor: pointer;
+}
+
+/* License section */
+.soar-license-settings .soar-status {
+    font-size: 14px;
+    padding: 10px 0;
+}
+
+/* Notices inside tabs */
+.soar-tab-content .notice.inline {
+    margin: 10px 0;
+}
+
+/* Overview */
+.soar-overview ol {
+    list-style: decimal;
+    padding-left: 20px;
+}
+
+.soar-overview ol li {
+    margin-bottom: 8px;
+}
